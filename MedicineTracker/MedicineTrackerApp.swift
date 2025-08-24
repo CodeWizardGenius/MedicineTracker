@@ -1,17 +1,13 @@
-//
-//  MedicineTrackerApp.swift
-//  MedicineTracker
-//
-//  Created by Barış Karapelit on 24.08.2025.
-//
-
+// MARK: MedicineTrackerApp.swift (App giriş dosyası)
 import SwiftUI
+import SwiftData
 
 @main
 struct MedicineTrackerApp: App {
-    var body: some Scene {
-        WindowGroup {
-            ContentView()
-        }
-    }
+var body: some Scene {
+WindowGroup {
+ContentView()
+}
+.modelContainer(for: Medicine.self)
+}
 }
